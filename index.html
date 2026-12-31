@@ -1,7 +1,26 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>StudySpace</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#172b42;font:17px/1.5 Arial,sans-serif}header{background:#12314a;color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between}strong.brand{font-size:26px;letter-spacing:-1px}nav{display:flex;gap:8px}button,select,input{font:inherit}button{cursor:pointer;border:1px solid #315a75;border-radius:8px;padding:10px 17px;background:white;color:#163c59;font-weight:700}button.primary,nav button.active{background:#08675e;color:white;border-color:#08675e}nav button{background:transparent;color:white;border-color:#6c8799}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b65000;outline-offset:3px}main:focus{outline:none}main:focus{outline:none}main:focus{outline:none}main{max-width:1050px;margin:30px auto;padding:0 24px}h1{font-size:36px;line-height:1.15;margin:8px 0}h2{font-size:23px;margin:0 0 8px}p{margin:6px 0 15px}.eyebrow{color:#08675e;font-weight:bold;letter-spacing:1.5px;font-size:13px}.panel{background:white;border:1px solid #c4d1dc;border-radius:14px;padding:22px;margin:18px 0}.filters,.cards{display:flex;gap:16px;flex-wrap:wrap}.filters label{flex:1;min-width:180px}label{display:block;font-weight:bold}select,input{display:block;width:100%;border:1px solid #708797;border-radius:7px;padding:10px;background:white;color:#172b42;margin-top:5px}.card{flex:1;min-width:220px;background:white;border:1px solid #c4d1dc;border-radius:12px;padding:20px}.tag{display:inline-block;background:#e0f3ed;color:#075447;padding:3px 10px;border-radius:20px;font-size:14px;font-weight:bold}.muted{color:#41576c}.notice{background:#e0f3ed;border-left:5px solid #08675e;padding:12px 16px;margin:14px 0}.error{background:#fff0e4;border-color:#a44100;color:#702b00}footer{max-width:1050px;margin:28px auto;padding:0 24px;color:#41576c;font-size:14px}.actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.hidden{display:none}@media(max-width:650px){header{align-items:flex-start;flex-direction:column;gap:12px}main{margin:20px auto}h1{font-size:29px}}
+*{box-sizing:border-box}body{margin:0;background:#f2f5f8;color:#172b42;font:17px/1.5 Arial,sans-serif}header{background:#12314a;color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between}strong.brand{font-size:26px;letter-spacing:-1px}nav{display:flex;gap:8px}button,select,input{font:inherit}button{cursor:pointer;border:1px solid #315a75;border-radius:8px;padding:10px 17px;background:white;color:#163c59;font-weight:700}button.primary,nav button.active{background:#08675e;color:white;border-color:#08675e}nav button{background:transparent;color:white;border-color:#6c8799}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b65000;outline-offset:3px}main:focus{outline:none}main:focus{outline:none}main:focus{outline:none}main{max-width:1050px;margin:30px auto;padding:0 24px}h1{font-size:36px;line-height:1.15;margin:8px 0}h2{font-size:23px;margin:0 0 8px}p{margin:6px 0 15px}.eyebrow{color:#08675e;font-weight:bold;letter-spacing:1.5px;font-size:13px}.panel{background:white;border:1px solid #c4d1dc;border-radius:14px;padding:22px;margin:18px 0}.filters,.cards{display:flex;gap:16px;flex-wrap:wrap}.filters label{flex:1;min-width:180px}label{display:block;font-weight:bold}select,input{display:block;width:100%;border:1px solid #708797;border-radius:7px;padding:10px;background:white;color:#172b42;margin-top:5px}.card{flex:1;min-width:220px;background:white;border:1px solid #c4d1dc;border-radius:12px;padding:20px}.tag{display:inline-block;background:#e0f3ed;color:#075447;padding:3px 10px;border-radius:20px;font-size:14px;font-weight:bold}.muted{color:#41576c}.notice{background:#e0f3ed;border-left:5px solid #08675e;padding:12px 16px;margin:14px 0}.error{background:#fff0e4;border-color:#a44100;color:#702b00}footer{max-width:1050px;margin:28px auto;padding:0 24px;color:#41576c;font-size:14px}.actions{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}.hidden{display:none}@media(max-width:650px){
+body{font-size:16px}
+header{position:sticky;top:0;z-index:5;display:block;padding:13px 16px}
+strong.brand{display:block;font-size:24px}
+.account{display:block;margin-top:2px;font-size:12px}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:10;background:#fff;padding:7px 6px calc(7px + env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;border-top:1px solid #c4d1dc}
+nav button{min-width:0;min-height:48px;padding:7px 2px;font-size:11px;line-height:1.15;color:#163c59;background:#fff;border-color:transparent}
+nav button.active{background:#e0f3ed;color:#075447;border-color:#08675e}
+main{margin:20px auto 12px;padding:0 16px 78px}
+h1{font-size:29px}
+.panel{padding:16px;margin:14px 0}
+.filters{gap:12px}
+.filters label{min-width:100%;width:100%}
+.cards{display:grid;grid-template-columns:1fr;gap:12px}
+.card{min-width:0;width:100%;padding:17px}
+.login-wrap{min-height:calc(100dvh - 76px);padding:22px 0 75px}
+.login-card{padding:22px}
+body.login header{text-align:center}
+body.login nav,body.login footer{display:none}
+}
 
 .login-wrap{min-height:calc(100vh - 145px);display:grid;place-items:center;padding:30px 24px}
 .login-card{width:min(100%,460px);background:#fff;border:1px solid #c4d1dc;border-radius:16px;padding:30px;box-shadow:0 14px 40px rgba(18,49,74,.08)}
@@ -16,6 +35,21 @@
 body.login header{justify-content:center}
 body.login nav,body.login footer{display:none}
 @media(max-width:650px){.login-card{padding:23px}}
+
+body{font-family:Inter,ui-sans-serif,system-ui,Arial,sans-serif;background:#f5f7fa}
+header{background:linear-gradient(115deg,#12314a,#155461)}
+strong.brand{display:flex;align-items:center;gap:10px}
+strong.brand:before{content:"S";display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#b9eee0;color:#075447;font-size:20px;font-weight:800;letter-spacing:0}
+button{transition:background-color .15s ease,border-color .15s ease,transform .15s ease}
+button:hover:not(:disabled){transform:translateY(-1px);border-color:#08675e}
+.card{box-shadow:0 4px 14px rgba(18,49,74,.045)}
+.login-card{box-shadow:0 18px 48px rgba(18,49,74,.1);border-top:4px solid #0b776c}
+.login-card input::placeholder{color:#6b7f91}
+@media(max-width:650px){
+ nav{background:rgba(255,255,255,.98);border-top:1px solid #d5dfe7;box-shadow:0 -5px 20px rgba(18,49,74,.07)}
+ nav button.active{box-shadow:0 2px 8px rgba(8,103,94,.12)}
+ body.login{background:radial-gradient(ellipse at 50% 38%,#e7f4f0 0%,#f5f7fa 62%)}
+}
 </style></head><body>
 <header><strong class="brand">StudySpace</strong><span id="account" class="account"></span><nav aria-label="Main navigation"><button id="browseNav" onclick="browse()">Find rooms</button><button id="bookNav" onclick="bookings()">My bookings</button><button id="logoutNav" onclick="logout()">Log out</button><button id="accountNav" onclick="accountPage()">My account</button></nav></header>
 <main id="main" tabindex="-1"></main><footer>Campus study-room booking · Interactive HCI prototype · Sample room data</footer>
@@ -42,7 +76,7 @@ function showLogin(error=''){
   document.getElementById('account').textContent='';
   document.getElementById('browseNav').classList.remove('active');
   document.getElementById('bookNav').classList.remove('active');
-  main.innerHTML='<div class="login-wrap"><section class="login-card"><div class="eyebrow">WELCOME TO STUDYSPACE</div><h1>Log in to your account</h1><p class="muted">Sign in to find and book a campus study room.</p><div id="loginError" class="login-error '+(error?'show':'')+'" role="alert">'+error+'</div><form onsubmit="login(event)"><label for="email">Student email</label><input id="email" name="email" type="email" autocomplete="username" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required><button class="primary" type="submit">Sign in</button></form></section></div>';
+  main.innerHTML='<div class="login-wrap"><section class="login-card"><div class="eyebrow">WELCOME TO STUDYSPACE</div><h1>Log in to your account</h1><p class="muted">Sign in to find and book a campus study room.</p><div id="loginError" class="login-error '+(error?'show':'')+'" role="alert">'+error+'</div><form onsubmit="login(event)"><label for="email">Student email</label><input id="email" name="email" type="email" autocomplete="username" placeholder="you@campus.edu" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required><button class="primary" type="submit">Sign in</button></form></section></div>';
 }
 function login(event){
   event.preventDefault();
